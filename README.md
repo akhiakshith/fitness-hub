@@ -23,7 +23,7 @@ Fitness Hub is a browser-based fitness and exercise guide built with HTML, CSS a
 - **BMI Calculator:** Evaluates height-to-weight body mass index scores and outputs categorized fitness brackets (e.g. Underweight, Normal, Overweight, Obese).
 
 ### 4. Branded Form Entry
-- Premium glassmorphic Sign-in interface (`login.html`) with customized term panels and client credential handling.
+- Premium glassmorphic sign-in interface (`login.html`) with a terms overlay. This is a front-end mock-up only; it does not authenticate users or store accounts.
 
 ---
 
@@ -39,7 +39,8 @@ fitness-hub/
 ├── fitnesshub.html      # Main interactive home dashboard
 ├── calorie.html         # Calorie intake calculator
 ├── bmi.html             # Body Mass Index calculator
-├── login.html           # Sign-in portal with Terms overlay
+├── login.html           # Sign-in interface mock-up with Terms overlay
+├── Script1.js           # Shared navigation behaviour (guarded for pages without a sidebar)
 ├── style1.css           # Global dashboard style configurations
 ├── female.css           # Layouts for female exercise index pages
 ├── male.css             # Layouts for male exercise index pages
