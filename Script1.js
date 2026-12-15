@@ -1,39 +1,39 @@
+const body = document.body;
+const nav = document.querySelector("nav");
+const sidebarOpen = document.querySelector(".sidebarOpen");
+const sidebarClose = document.querySelector(".sidebarClose");
 
-const body = document.querySelector("body"),
-      nav = document.querySelector("nav"),
-      sidebarOpen = document.querySelector(".sidebarOpen"),
-      sidebarClose = document.querySelector(".sidebarClose");
-
-// js code to toggle sidebar
-sidebarOpen.addEventListener("click" , () =>{
-    nav.classList.add("active");
+// The shared script is used by pages with different navigation layouts.
+// Attach handlers only when the relevant controls exist on that page.
+sidebarOpen?.addEventListener("click", () => {
+    nav?.classList.add("active");
 });
 
-sidebarClose.addEventListener("click" , () =>{
-    nav.classList.remove("active");
+sidebarClose?.addEventListener("click", () => {
+    nav?.classList.remove("active");
 });
 
-body.addEventListener("click" , e =>{
-    let clickedElm = e.target;
+body?.addEventListener("click", (event) => {
+    const target = event.target;
+    if (!(target instanceof Element) || !nav) return;
 
-    if(!clickedElm.classList.contains("sidebarOpen") && !clickedElm.classList.contains("menu")){
+    if (!target.closest(".sidebarOpen") && !target.closest(".menu")) {
         nav.classList.remove("active");
     }
 });
+
 function checkScreenSize() {
     const leftSection = document.getElementById("leftSection");
     const rightSection = document.getElementById("rightSection");
     const leftSection2 = document.getElementById("leftSection2");
     const rightSection2 = document.getElementById("rightSection2");
-    if (window.innerWidth < 768) {
+
+    if (window.innerWidth >= 768) return;
+
+    if (leftSection?.parentNode && rightSection?.parentNode === leftSection.parentNode) {
         leftSection.parentNode.insertBefore(rightSection, leftSection);
+    }
+    if (leftSection2?.parentNode && rightSection2?.parentNode === leftSection2.parentNode) {
         leftSection2.parentNode.insertBefore(rightSection2, leftSection2);
-    } else {
-        leftSection.parentNode.insertBefore(leftSection, rightSection);
-        leftSection2.parentNode.insertBefore(leftSection2, rightSection2);
     }
 }
-
-
-// window.addEventListener("resize", checkScreenSize);
-// checkScreenSize();
