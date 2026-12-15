@@ -1,6 +1,9 @@
 # 🏋️ Fitness Hub — Interactive Training & Diagnostic Dashboard
 
-A premium, front-end training application built around a high-tech obsidian carbon dark theme with glowing neon-orange accents. It features interactive muscle map body scanners, workout planners, and diagnostic health calculators.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-111111?style=for-the-badge&logo=google-chrome&logoColor=white)](https://akshith-portfolio-tau.vercel.app)
+
+Fitness Hub is a browser-based fitness and exercise guide built with HTML, CSS and JavaScript. It combines clickable male and female muscle maps, exercise guidance, and simple BMI and calorie calculators.
 
 ---
 
