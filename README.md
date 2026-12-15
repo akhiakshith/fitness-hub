@@ -1,64 +1,36 @@
-# 🏋️ Fitness Hub — Interactive Training & Diagnostic Dashboard
+# Fitness Hub — Interactive Workout Guide
 
+[Portfolio website](https://akshith-portfolio-tau.vercel.app) · [Source code](https://github.com/akhiakshith/fitness-hub)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-111111?style=for-the-badge&logo=google-chrome&logoColor=white)](https://akshith-portfolio-tau.vercel.app)
+Fitness Hub is a browser-based fitness guide built with HTML, CSS and JavaScript. Visitors can explore male and female muscle maps, open targeted exercise guides, and use simple BMI and calorie calculators.
 
-Fitness Hub is a browser-based fitness and exercise guide built with HTML, CSS and JavaScript. It combines clickable male and female muscle maps, exercise guidance, and simple BMI and calorie calculators.
+## Features
+- Interactive male and female anatomy maps with clickable muscle regions.
+- Separate exercise guides for chest, biceps, abs, thighs and calves.
+- BMI and calorie-estimation pages.
+- Nutrition and wellness content pages.
+- A login/about interface mock-up; it does not provide real authentication or account storage.
 
----
+## Technology
+- HTML5, CSS3 and vanilla JavaScript.
+- HTML image maps for anatomy navigation.
+- Local image/video assets and Google Fonts.
 
-## ⚡ Main Features
+## Key files
+- `fitnesshub.html` — main anatomy-map landing page.
+- `calorie.html` and `bmi.html` — fitness calculators.
+- `F*.html` and `M*.html` — female and male exercise guides.
+- `MostPreferred.html` and `Nutritional_Vid.html` — additional exercise/nutrition content.
+- `Script1.js` and the CSS files — shared navigation and page styling.
 
-### 1. Interactive Anatomy Scanners
-- **Gender-Specific Maps:** Integrated dual SVG-mapped anatomical diagrams for both **male** and **female** physiological frames.
-- **Muscle-Targeted Navigation:** Interactive polygon areas on the chest, biceps, abs, thighs, and calves link directly to targeted exercise guides.
+## Run locally
+No build step or package installation is required.
 
-### 2. Muscle Training Databases
-- Clean, grid-based selectors for compound and isolation movements.
-- Detailed step-by-step instructions (e.g. Barbell Bench Press, Cable Chest Press, Dumbbell Incline Flys).
-- **Embedded Telemetry Video Players:** High-quality autoplaying loops demonstrating correct form and execution.
+    git clone https://github.com/akhiakshith/fitness-hub.git
+    cd fitness-hub
+    python -m http.server 8000
 
-### 3. Integrated Health Calculators
-- **Calorie Calculator:** Computes estimated baseline daily caloric needs based on a customized Harris-Benedict mathematical formula.
-- **BMI Calculator:** Evaluates height-to-weight body mass index scores and outputs categorized fitness brackets (e.g. Underweight, Normal, Overweight, Obese).
+Open http://localhost:8000/fitnesshub.html.
 
-### 4. Branded Form Entry
-- Premium glassmorphic sign-in interface (`login.html`) with a terms overlay. This is a front-end mock-up only; it does not authenticate users or store accounts.
-
----
-
-## 🛠️ Tech Stack & Design Architecture
-
-- **Interface:** HTML5, custom-styled SVG Image Maps
-- **Styling:** CSS3 (floating blur headers, obsidian carbon variables, glowing active states)
-- **Interactive Scripting:** JavaScript (validation, math engines, slide animation triggers)
-- **Typography:** Google Fonts (`Outfit` & `Space Grotesk`)
-
-```
-fitness-hub/
-├── fitnesshub.html      # Main interactive home dashboard
-├── calorie.html         # Calorie intake calculator
-├── bmi.html             # Body Mass Index calculator
-├── login.html           # Sign-in interface mock-up with Terms overlay
-├── Script1.js           # Shared navigation behaviour (guarded for pages without a sidebar)
-├── style1.css           # Global dashboard style configurations
-├── female.css           # Layouts for female exercise index pages
-├── male.css             # Layouts for male exercise index pages
-├── substyle.css         # Styling for nutritional/misc subpages
-├── F[muscle].html       # Female targeted muscle guides (e.g., Fchest.html)
-├── M[muscle].html       # Male targeted muscle guides (e.g., Mchest.html)
-└── assets/              # Loop videos and graphics
-```
-
----
-
-## 🚀 Launch Instructions
-
-Since the dashboard is composed of client-side static web technologies, it can be launched directly:
-
-1. Open `fitnesshub.html` in any modern web browser.
-2. Alternatively, run a simple local web server from the project directory:
-   ```bash
-   python -m http.server 8000
-   ```
-   Open `http://localhost:8000/fitnesshub.html` to explore the interactive anatomy map.
+## Notes
+BMI and calorie results are informational estimates, not medical advice. The login interface is a visual mock-up, and the project currently has no production authentication or user database.
