@@ -1,6 +1,6 @@
 # Fitness Hub — Interactive Workout Guide
 
-[Live demo](https://fitness-hub-amber.vercel.app) · [Portfolio](https://akshith-portfolio-tau.vercel.app) · [Source code](https://github.com/akhiakshith/fitness-hub)
+[Live demo](https://fitness-hub-akhiakshiths-projects.vercel.app) · [Portfolio](https://akshith-portfolio-tau.vercel.app) · [Source code](https://github.com/akhiakshith/fitness-hub)
 
 Fitness Hub is a browser-based fitness guide built with HTML, CSS and JavaScript. Visitors can explore male and female muscle maps, open targeted exercise guides, and use simple BMI and calorie calculators.
 
