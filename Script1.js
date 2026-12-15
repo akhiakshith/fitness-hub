@@ -37,3 +37,12 @@ function checkScreenSize() {
         leftSection2.parentNode.insertBefore(rightSection2, leftSection2);
     }
 }
+
+
+// Apply the mobile layout adjustment on first load and when the viewport changes.
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", checkScreenSize, { once: true });
+} else {
+    checkScreenSize();
+}
+window.addEventListener("resize", checkScreenSize);
